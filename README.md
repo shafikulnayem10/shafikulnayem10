@@ -94,6 +94,28 @@
 
 **[SkyFlyer OpenGL](https://github.com/ishranahar/SkyFlyer-OpenGL)**: contributed drone design, background logic, and the score and collision system.
 
+**[CopyLekha](https://github.com/hossain101199/CopyLekha)** (open source, first contribution): added a **Copy mistakes** button to the Result page. [PR #5](https://github.com/hossain101199/CopyLekha/pull/5) for [issue #1](https://github.com/hossain101199/CopyLekha/issues/1) is **open and awaiting maintainer review** (not merged yet).
+
+- **What I built:** a button that copies a plain-text, numbered summary of the learner's mistakes (correct word, what was typed, kind) so it can be pasted into an AI chat. It shows a toast, and a second toast if the browser blocks the clipboard. The button is hidden when there are no mistakes.
+- **Stack:** Next.js, React, TypeScript, Tailwind, Sonner, Vitest, Testing Library, Playwright.
+- **Also done:** 4 new unit tests, and `docs/PRD.md` updated with the new requirement (as CONTRIBUTING asks). Lint, format, typecheck, build, the full unit suite (387 tests) and e2e (3 tests) passed on my machine.
+- **Workflow practised:** fork, upstream remote, feature branch, Conventional Commits, push to fork, pull request with screenshots and `Closes #1`.
+
+<details>
+<summary><b>Challenges and how I solved them</b></summary>
+
+| Challenge | How I solved it |
+|---|---|
+| Clipboard can fail (permissions, insecure context) | Wrapped `navigator.clipboard.writeText` in try/catch, showed a failure toast, and tested both paths by mocking a rejected promise |
+| Testing clipboard and toasts in jsdom | Used `userEvent.setup()` fake clipboard to read back the copied text, and mocked `sonner` to assert the toast message |
+| Prettier check failed on my hand-applied files (CRLF line endings, missing blank lines, import order) | Found the repo's `.gitattributes` forces LF, ran `prettier --write`, and re-verified with `npm run check` |
+| Default `npm test` workers timed out on my slow laptop | Confirmed it was not a code problem by running the changed test alone, then the full suite with `--maxWorkers=2` |
+| System drive was full, which blocked Playwright browser and temp downloads | Redirected temp, npm cache and Playwright browsers to another drive using environment variables, then ran e2e successfully |
+| Docs table re-aligned by Prettier made a noisy diff | Shortened my new table row so only one line changed, and noted the whitespace-only part in the PR |
+| First-time contributor CI and Vercel preview need maintainer approval | Left a polite comment on the PR and waited, without pushing extra commits |
+
+</details>
+
 ---
 
 ## 📊 GitHub Stats
