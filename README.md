@@ -92,7 +92,7 @@
 
 ## 🤝 Contributed Projects
 
-**[SkyFlyer OpenGL](https://github.com/ishranahar/SkyFlyer-OpenGL)**: contributed drone design, background logic, and the score and collision system.
+
 
 **[CopyLekha](https://github.com/hossain101199/CopyLekha)** (open source, first contribution): added a **Copy mistakes** button to the Result page. [PR #5](https://github.com/hossain101199/CopyLekha/pull/5) for [issue #1](https://github.com/hossain101199/CopyLekha/issues/1) is **open and awaiting maintainer review** (not merged yet).
 
