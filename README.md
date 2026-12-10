@@ -23,6 +23,7 @@
 - 💻 I build and deploy **full-stack web apps** with React, Next.js, Node.js, Express, and MongoDB
 - 🔬 Undergraduate researcher: co-author of **two IEEE conference papers** (ICCIT 2025, QPAIN 2026)
 - 🏅 Dean's Award (2025) and Academic Merit-Based Scholarship (2024)
+- 🏆 **6th place** in the Mirror Inter University Programming Contest, MU CSE Fest 2026
 - 📍 Dhaka, Bangladesh
 
 ---
@@ -46,6 +47,16 @@
 - **Estimating Technical Debt with Machine Learning**, IEEE QPAIN 2026 ([DOI](https://doi.org/10.1109/QPAIN69676.2026.11546159)): 55 million Java files from 100,000 GitHub repositories; best R² 0.9250.
 - **Explainable Federated Learning for Mobile Health**, IEEE ICCIT 2025 ([DOI](https://doi.org/10.1109/ICCIT68739.2025.11490349)): 94.04% accuracy, 0.9876 AUC, 75% bandwidth savings.
 - **Ongoing:** oral disease classification (CNN-ViT with YOLO and Grad-CAM++), thyroid nodule detection (thesis), and software requirement ambiguity detection.
+
+---
+
+## 🏆 Competitive Programming
+
+**[Mirror] Inter University Programming Contest, MU CSE Fest 2026** (organized by Progsity, 5 December 2026, 5 hours, ICPC rules, 11 problems): achieved **6th place**.
+
+- **Solutions and standings:** [Mirror-Inter-University-Programming-Contest-MU-CSE-Fest-2026](https://github.com/shafikulnayem10/Mirror-Inter-University-Programming-Contest-MU-CSE-Fest-2026)
+- **Languages used:** Python and C++
+- **Practice:** [LeetCode profile](https://leetcode.com/u/c7YS7mxsOg/) and [solutions repository](https://github.com/shafikulnayem10/My-LeetCode-Problem-Solving)
 
 ---
 
