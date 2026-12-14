@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=800&color=79C0FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Shafiqul+Islam+Nayem;Full-Stack+Web+Developer+(MERN);CSE+Student+%7C+IEEE+Co-author" alt="Typing intro" />
@@ -23,6 +24,7 @@
 - 💻 I build and deploy **full-stack web apps** with React, Next.js, Node.js, Express, and MongoDB
 - 🔬 Undergraduate researcher: co-author of **two IEEE conference papers** (ICCIT 2025, QPAIN 2026)
 - 🏅 Dean's Award (2025) and Academic Merit-Based Scholarship (2024)
+- 🏆 **4th place** in CodeShian Winter Contest 2026
 - 🏆 **6th place** in the Mirror Inter University Programming Contest, MU CSE Fest 2026
 - 📍 Dhaka, Bangladesh
 
@@ -51,6 +53,12 @@
 ---
 
 ## 🏆 Competitive Programming
+
+**[CodeShian Winter Contest 2026](https://www.codeshian.com/contests/107/standings)**: achieved **4th place** representing American International University-Bangladesh (AIUB).
+
+- **Problems solved:** 8
+- **Score:** 140
+- **Official standings:** [View Contest Standings](https://www.codeshian.com/contests/107/standings)
 
 **[Mirror] Inter University Programming Contest, MU CSE Fest 2026** (organized by Progsity, 5 December 2026, 5 hours, ICPC rules, 11 problems): achieved **6th place**.
 
@@ -102,8 +110,6 @@
 ---
 
 ## 🤝 Contributed Projects
-
-
 
 **[CopyLekha](https://github.com/hossain101199/CopyLekha)** (open source, first contribution): added a **Copy mistakes** button to the Result page. [PR #5](https://github.com/hossain101199/CopyLekha/pull/5) for [issue #1](https://github.com/hossain101199/CopyLekha/issues/1) is **open and awaiting maintainer review** (not merged yet).
 
